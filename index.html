@@ -1,0 +1,398 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ART</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<main class="book-scroll">
+    <div class="book-stage">
+
+        <!-- ================= HERO PAGE ================= -->
+        <section class="hero">
+
+            <!-- Background Video -->
+            <video class="hero-video" autoplay muted loop playsinline>
+                <source src="background.mp4" type="video/mp4">
+            </video>
+
+            <!-- Lighting Overlay -->
+            <div class="hero-overlay" aria-hidden="true"></div>
+
+            <!-- Crack Effect Layer -->
+            <div class="crack-overlay" aria-hidden="true"></div>
+
+            <!-- Title + Next Page Button -->
+            <div class="hero-center">
+                <h1 data-title="IT'S HELL">IT'S HELL</h1>
+                <button
+                    class="hero-skull-btn"
+                    type="button"
+                    aria-label="Go to collection page"
+                    hidden
+                >
+                    <img
+                        class="hero-skull-icon"
+                        src="human-skull.svg"
+                        alt=""
+                        aria-hidden="true"
+                    >
+                </button>
+            </div>
+
+            <!-- Fragment Container (JS generates pieces inside this) -->
+            <div class="hero-fragments" aria-hidden="true"></div>
+
+        </section>
+        <!-- ================================================= -->
+
+
+        <!-- ================= COLLECTION PAGE ================= -->
+        <section class="collection" id="collection">
+
+            <!-- Background Video -->
+            <video class="collection-video" autoplay muted loop playsinline aria-hidden="true">
+                <source src="background.mp4" type="video/mp4">
+            </video>
+
+            <div class="collection-nav">
+                <button
+                    class="collection-back-btn"
+                    type="button"
+                    aria-label="Go back to first page"
+                >
+                    <img
+                        src="back-button.png"
+                        alt=""
+                        aria-hidden="true"
+                    >
+                </button>
+                <p class="collection-back-text" aria-hidden="true">BACK</p>
+            </div>
+
+            <div class="collection-shell">
+                <p class="eyebrow">Gaming Tab</p>
+                <h2>Welcome to Hell</h2>
+                <p class="intro">
+                    Where every step tests your strength,
+                    <br>
+                    and only the toughest find their way out.
+                </p>
+
+                <div class="image-search" role="search" aria-label="Game search">
+                    <label class="image-search-label" for="image-search-input">Find Your Game</label>
+                    <div class="image-search-row">
+                        <input
+                            id="image-search-input"
+                            class="image-search-input"
+                            type="search"
+                            placeholder="Search by title, genre, studio, platform..."
+                            autocomplete="off"
+                        >
+                        <button class="image-search-btn" type="button">Search Games</button>
+                        <button class="image-search-clear" type="button" hidden>Clear</button>
+                    </div>
+                    <p class="image-search-status" aria-live="polite"></p>
+                </div>
+
+                <div class="game-section">
+                    <h3 class="genre-title">Horror and Scary Games</h3>
+                    <div class="collection-grid">
+                        <article class="art-card" data-card-id="game-01">
+                            <div class="art-card-media media-game-01" style="--listing-image-url: url('listing-a.jpg');"></div>
+                            <h3>Resident Evil 4 Remake</h3>
+                            <p>Genre: Horror, Survival | Studio: Capcom | Platforms: PC, PlayStation, Xbox</p>
+                        </article>
+                        <article class="art-card" data-card-id="game-02">
+                            <div class="art-card-media media-game-02" style="--listing-image-url: url('listing-b.jpg');"></div>
+                            <h3>Dead Space Remake</h3>
+                            <p>Genre: Horror, Sci-Fi | Studio: Motive | Platforms: PC, PlayStation, Xbox</p>
+                        </article>
+                        <article class="art-card" data-card-id="game-03">
+                            <div class="art-card-media media-game-03" style="--listing-image-url: url('listing-c.jpg');"></div>
+                            <h3>Alan Wake 2</h3>
+                            <p>Genre: Psychological Horror, Story | Studio: Remedy | Platforms: PC, PlayStation, Xbox</p>
+                        </article>
+                        <article class="art-card" data-card-id="game-04">
+                            <div class="art-card-media media-game-04" style="--listing-image-url: url('listing-d.jpg');"></div>
+                            <h3>Silent Hill 2 Remake</h3>
+                            <p>Genre: Horror, Story | Studio: Bloober Team | Platforms: PlayStation, PC</p>
+                        </article>
+                        <article class="art-card" data-card-id="game-05">
+                            <div class="art-card-media media-game-05" style="--listing-image-url: url('listing-e.jpg');"></div>
+                            <h3>Outlast</h3>
+                            <p>Genre: Horror, Survival | Studio: Red Barrels | Platforms: PC, PlayStation, Xbox</p>
+                        </article>
+                        <article class="art-card" data-card-id="game-06">
+                            <div class="art-card-media media-game-06" style="--listing-image-url: url('listing-f.jpg');"></div>
+                            <h3>Amnesia: The Bunker</h3>
+                            <p>Genre: Horror, Stealth | Studio: Frictional Games | Platforms: PC, PlayStation, Xbox</p>
+                        </article>
+                        <article class="art-card" data-card-id="game-07">
+                            <div class="art-card-media media-game-07" style="--listing-image-url: url('listing-g.jpg');"></div>
+                            <h3>The Evil Within 2</h3>
+                            <p>Genre: Horror, Action | Studio: Tango Gameworks | Platforms: PC, PlayStation, Xbox</p>
+                        </article>
+                        <article class="art-card" data-card-id="game-08">
+                            <div class="art-card-media media-game-08" style="--listing-image-url: url('listing-h.jpg');"></div>
+                            <h3>Phasmophobia</h3>
+                            <p>Genre: Horror, Co-op | Studio: Kinetic Games | Platforms: PC, Console</p>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="game-section">
+                    <h3 class="genre-title">Story Games</h3>
+                    <div class="collection-grid">
+                        <article class="art-card" data-card-id="game-09">
+                            <div class="art-card-media media-game-09" style="--listing-image-url: url('listing-i.jpg');"></div>
+                            <h3>The Last of Us Part I</h3>
+                            <p>Genre: Story, Action Adventure | Studio: Naughty Dog | Platforms: PlayStation, PC</p>
+                        </article>
+                        <article class="art-card" data-card-id="game-10">
+                            <div class="art-card-media media-game-10" style="--listing-image-url: url('listing-j.jpg');"></div>
+                            <h3>Red Dead Redemption 2</h3>
+                            <p>Genre: Story, Open World | Studio: Rockstar Games | Platforms: PC, PlayStation, Xbox</p>
+                        </article>
+                        <article class="art-card" data-card-id="game-11">
+                            <div class="art-card-media media-game-11" style="--listing-image-url: url('listing-k.jpg');"></div>
+                            <h3>God of War Ragnarok</h3>
+                            <p>Genre: Story, Action | Studio: Santa Monica Studio | Platforms: PlayStation</p>
+                        </article>
+                        <article class="art-card" data-card-id="game-12">
+                            <div class="art-card-media media-game-12" style="--listing-image-url: url('listing-l.jpg');"></div>
+                            <h3>Detroit: Become Human</h3>
+                            <p>Genre: Story, Choice-Based | Studio: Quantic Dream | Platforms: PC, PlayStation</p>
+                        </article>
+                        <article class="art-card" data-card-id="game-13">
+                            <div class="art-card-media media-game-13" style="--listing-image-url: url('listing-m.jpg');"></div>
+                            <h3>A Plague Tale: Requiem</h3>
+                            <p>Genre: Story, Stealth | Studio: Asobo Studio | Platforms: PC, PlayStation, Xbox</p>
+                        </article>
+                        <article class="art-card" data-card-id="game-14">
+                            <div class="art-card-media media-game-14" style="--listing-image-url: url('listing-n.jpg');"></div>
+                            <h3>Life Is Strange</h3>
+                            <p>Genre: Story, Episodic | Studio: Dontnod | Platforms: PC, PlayStation, Xbox, Switch</p>
+                        </article>
+                        <article class="art-card" data-card-id="game-15">
+                            <div class="art-card-media media-game-15" style="--listing-image-url: url('listing-o.jpg');"></div>
+                            <h3>Uncharted 4: A Thief&#39;s End</h3>
+                            <p>Genre: Story, Action Adventure | Studio: Naughty Dog | Platforms: PlayStation, PC</p>
+                        </article>
+                        <article class="art-card" data-card-id="game-16">
+                            <div class="art-card-media media-game-16" style="--listing-image-url: url('listing-p.jpg');"></div>
+                            <h3>What Remains of Edith Finch</h3>
+                            <p>Genre: Story, Indie Narrative | Studio: Giant Sparrow | Platforms: PC, PlayStation, Xbox, Switch</p>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="game-section">
+                    <h3 class="genre-title">AAA Games</h3>
+                    <div class="collection-grid">
+                        <article class="art-card" data-card-id="game-17">
+                            <div class="art-card-media media-game-17" style="--listing-image-url: url('listing-q.jpg');"></div>
+                            <h3>Elden Ring</h3>
+                            <p>Genre: AAA, Action RPG | Studio: FromSoftware | Platforms: PC, PlayStation, Xbox</p>
+                        </article>
+                        <article class="art-card" data-card-id="game-18">
+                            <div class="art-card-media media-game-18" style="--listing-image-url: url('listing-r.jpg');"></div>
+                            <h3>Cyberpunk 2077</h3>
+                            <p>Genre: AAA, Open World RPG | Studio: CD Projekt Red | Platforms: PC, PlayStation, Xbox</p>
+                        </article>
+                        <article class="art-card" data-card-id="game-19">
+                            <div class="art-card-media media-game-19" style="--listing-image-url: url('listing-s.jpg');"></div>
+                            <h3>Grand Theft Auto V</h3>
+                            <p>Genre: AAA, Open World Action | Studio: Rockstar Games | Platforms: PC, PlayStation, Xbox</p>
+                        </article>
+                        <article class="art-card" data-card-id="game-20">
+                            <div class="art-card-media media-game-20" style="--listing-image-url: url('listing-t.jpg');"></div>
+                            <h3>The Witcher 3: Wild Hunt</h3>
+                            <p>Genre: AAA, Story RPG | Studio: CD Projekt Red | Platforms: PC, PlayStation, Xbox, Switch</p>
+                        </article>
+                        <article class="art-card" data-card-id="game-21">
+                            <div class="art-card-media media-game-21" style="--listing-image-url: url('listing-u.jpg');"></div>
+                            <h3>Assassin&#39;s Creed Valhalla</h3>
+                            <p>Genre: AAA, Action RPG | Studio: Ubisoft | Platforms: PC, PlayStation, Xbox</p>
+                        </article>
+                        <article class="art-card" data-card-id="game-22">
+                            <div class="art-card-media media-game-22" style="--listing-image-url: url('listing-v.jpg');"></div>
+                            <h3>Horizon Forbidden West</h3>
+                            <p>Genre: AAA, Open World Action | Studio: Guerrilla Games | Platforms: PlayStation, PC</p>
+                        </article>
+                        <article class="art-card" data-card-id="game-23">
+                            <div class="art-card-media media-game-23" style="--listing-image-url: url('listing-w.jpg');"></div>
+                            <h3>Marvel&#39;s Spider-Man 2</h3>
+                            <p>Genre: AAA, Superhero Action | Studio: Insomniac Games | Platforms: PlayStation</p>
+                        </article>
+                        <article class="art-card" data-card-id="game-24">
+                            <div class="art-card-media media-game-24" style="--listing-image-url: url('listing-x.jpg');"></div>
+                            <h3>Starfield</h3>
+                            <p>Genre: AAA, Space RPG | Studio: Bethesda Game Studios | Platforms: PC, Xbox</p>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="game-section">
+                    <h3 class="genre-title">Racing Games</h3>
+                    <div class="collection-grid">
+                        <article class="art-card" data-card-id="game-25">
+                            <div class="art-card-media media-game-25" style="--listing-image-url: url('listing-y.jpg');"></div>
+                            <h3>Forza Horizon 5</h3>
+                            <p>Genre: Racing, Open World | Studio: Playground Games | Platforms: PC, Xbox</p>
+                        </article>
+                        <article class="art-card" data-card-id="game-26">
+                            <div class="art-card-media media-game-26" style="--listing-image-url: url('listing-z.jpg');"></div>
+                            <h3>Gran Turismo 7</h3>
+                            <p>Genre: Racing, Simulation | Studio: Polyphony Digital | Platforms: PlayStation</p>
+                        </article>
+                        <article class="art-card" data-card-id="game-27">
+                            <div class="art-card-media media-game-27" style="--listing-image-url: url('listing-aa.jpg');"></div>
+                            <h3>F1 24</h3>
+                            <p>Genre: Racing, Formula | Studio: Codemasters | Platforms: PC, PlayStation, Xbox</p>
+                        </article>
+                        <article class="art-card" data-card-id="game-28">
+                            <div class="art-card-media media-game-28" style="--listing-image-url: url('listing-ab.jpg');"></div>
+                            <h3>Need for Speed Unbound</h3>
+                            <p>Genre: Racing, Arcade | Studio: Criterion Games | Platforms: PC, PlayStation, Xbox</p>
+                        </article>
+                        <article class="art-card" data-card-id="game-29">
+                            <div class="art-card-media media-game-29" style="--listing-image-url: url('listing-ac.jpg');"></div>
+                            <h3>The Crew Motorfest</h3>
+                            <p>Genre: Racing, Open World | Studio: Ivory Tower | Platforms: PC, PlayStation, Xbox</p>
+                        </article>
+                        <article class="art-card" data-card-id="game-30">
+                            <div class="art-card-media media-game-30" style="--listing-image-url: url('listing-ad.jpg');"></div>
+                            <h3>DiRT Rally 2.0</h3>
+                            <p>Genre: Racing, Rally Sim | Studio: Codemasters | Platforms: PC, PlayStation, Xbox</p>
+                        </article>
+                        <article class="art-card" data-card-id="game-31">
+                            <div class="art-card-media media-game-31" style="--listing-image-url: url('listing-a.jpg');"></div>
+                            <h3>Assetto Corsa Competizione</h3>
+                            <p>Genre: Racing, Simulation | Studio: Kunos Simulazioni | Platforms: PC, PlayStation, Xbox</p>
+                        </article>
+                        <article class="art-card" data-card-id="game-32">
+                            <div class="art-card-media media-game-32" style="--listing-image-url: url('listing-b.jpg');"></div>
+                            <h3>Mario Kart 8 Deluxe</h3>
+                            <p>Genre: Racing, Kart | Studio: Nintendo | Platforms: Switch</p>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="game-section">
+                    <h3 class="genre-title">Other Genres</h3>
+                    <div class="collection-grid">
+                        <article class="art-card" data-card-id="game-33">
+                            <div class="art-card-media media-game-33" style="--listing-image-url: url('listing-c.jpg');"></div>
+                            <h3>Counter-Strike 2</h3>
+                            <p>Genre: FPS, Competitive | Studio: Valve | Platforms: PC</p>
+                        </article>
+                        <article class="art-card" data-card-id="game-34">
+                            <div class="art-card-media media-game-34" style="--listing-image-url: url('listing-d.jpg');"></div>
+                            <h3>Valorant</h3>
+                            <p>Genre: FPS, Tactical Shooter | Studio: Riot Games | Platforms: PC, Console</p>
+                        </article>
+                        <article class="art-card" data-card-id="game-35">
+                            <div class="art-card-media media-game-35" style="--listing-image-url: url('listing-e.jpg');"></div>
+                            <h3>Dota 2</h3>
+                            <p>Genre: MOBA, Strategy | Studio: Valve | Platforms: PC</p>
+                        </article>
+                        <article class="art-card" data-card-id="game-36">
+                            <div class="art-card-media media-game-36" style="--listing-image-url: url('listing-f.jpg');"></div>
+                            <h3>League of Legends</h3>
+                            <p>Genre: MOBA, Competitive | Studio: Riot Games | Platforms: PC</p>
+                        </article>
+                        <article class="art-card" data-card-id="game-37">
+                            <div class="art-card-media media-game-37" style="--listing-image-url: url('listing-g.jpg');"></div>
+                            <h3>Fortnite</h3>
+                            <p>Genre: Battle Royale, Shooter | Studio: Epic Games | Platforms: PC, PlayStation, Xbox, Switch</p>
+                        </article>
+                        <article class="art-card" data-card-id="game-38">
+                            <div class="art-card-media media-game-38" style="--listing-image-url: url('listing-h.jpg');"></div>
+                            <h3>Minecraft</h3>
+                            <p>Genre: Sandbox, Survival | Studio: Mojang | Platforms: PC, PlayStation, Xbox, Switch</p>
+                        </article>
+                        <article class="art-card" data-card-id="game-39">
+                            <div class="art-card-media media-game-39" style="--listing-image-url: url('listing-i.jpg');"></div>
+                            <h3>Apex Legends</h3>
+                            <p>Genre: Battle Royale, FPS | Studio: Respawn Entertainment | Platforms: PC, PlayStation, Xbox, Switch</p>
+                        </article>
+                        <article class="art-card" data-card-id="game-40">
+                            <div class="art-card-media media-game-40" style="--listing-image-url: url('listing-j.jpg');"></div>
+                            <h3>Hades</h3>
+                            <p>Genre: Roguelike, Action | Studio: Supergiant Games | Platforms: PC, PlayStation, Xbox, Switch</p>
+                        </article>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <!-- ================================================= -->
+
+    </div>
+</main>
+
+<section class="search-popup" aria-hidden="true">
+    <div class="search-popup-backdrop" data-popup-close></div>
+    <div class="search-popup-panel" role="dialog" aria-modal="true" aria-label="Search results">
+        <div class="search-popup-head">
+            <h3 class="search-popup-title">Related Games</h3>
+            <button class="search-popup-close" type="button" data-popup-close aria-label="Close search results">Close</button>
+        </div>
+        <p class="search-popup-subtitle"></p>
+        <div class="search-popup-grid"></div>
+    </div>
+</section>
+
+<section class="game-detail-popup" aria-hidden="true">
+    <div class="game-detail-backdrop" data-game-popup-close></div>
+    <div class="game-detail-panel" role="dialog" aria-modal="true" aria-label="Game details">
+        <div class="game-detail-head">
+            <h3 class="game-detail-title">Game Details</h3>
+            <button class="game-detail-close" type="button" data-game-popup-close aria-label="Close game details">Close</button>
+        </div>
+        <div class="game-detail-media"></div>
+        <div class="game-detail-meta">
+            <p><strong>Genre:</strong> <span class="game-detail-genre">-</span></p>
+            <p><strong>Studio:</strong> <span class="game-detail-studio">-</span></p>
+            <p><strong>Platforms:</strong> <span class="game-detail-platforms">-</span></p>
+            <p><strong>Section:</strong> <span class="game-detail-section">-</span></p>
+        </div>
+        <div class="game-detail-links">
+            <a class="game-detail-link game-detail-link-steam" href="#" target="_blank" rel="noopener noreferrer">Steam Page</a>
+            <a class="game-detail-link game-detail-link-epic" href="#" target="_blank" rel="noopener noreferrer">Epic Games Page</a>
+            <a class="game-detail-link game-detail-link-wiki" href="#" target="_blank" rel="noopener noreferrer">Wikipedia</a>
+            <a class="game-detail-link game-detail-link-official" href="#" target="_blank" rel="noopener noreferrer">Official Page</a>
+        </div>
+        <div class="game-price-block">
+            <h4>12-Month Price Overview (USD)</h4>
+            <div class="game-price-table-wrap">
+                <table class="game-price-table">
+                    <thead>
+                        <tr>
+                            <th scope="col">Month</th>
+                            <th scope="col">Steam</th>
+                            <th scope="col">Epic</th>
+                        </tr>
+                    </thead>
+                    <tbody class="game-price-body"></tbody>
+                </table>
+            </div>
+            <p class="game-price-note">Price timeline loads when a game opens.</p>
+        </div>
+        <p class="game-detail-description"></p>
+    </div>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
+

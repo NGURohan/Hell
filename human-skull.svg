@@ -1,0 +1,51 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="boneCore" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(124 74) rotate(90) scale(154 140)">
+      <stop offset="0" stop-color="#FBF5EA"/>
+      <stop offset="0.44" stop-color="#E8DDCA"/>
+      <stop offset="1" stop-color="#B9A990"/>
+    </radialGradient>
+    <linearGradient id="boneShadow" x1="58" y1="52" x2="212" y2="214" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.6" stop-color="#000000" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.34"/>
+    </linearGradient>
+    <filter id="drop" x="18" y="12" width="220" height="232" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#drop)">
+    <path d="M128 24C84 24 52 58 52 102C52 133.5 68.8 156.5 90 170V198C90 216.8 105.2 232 124 232H132C150.8 232 166 216.8 166 198V170C187.2 156.5 204 133.5 204 102C204 58 172 24 128 24Z" fill="url(#boneCore)"/>
+    <path d="M128 24C84 24 52 58 52 102C52 133.5 68.8 156.5 90 170V198C90 216.8 105.2 232 124 232H132C150.8 232 166 216.8 166 198V170C187.2 156.5 204 133.5 204 102C204 58 172 24 128 24Z" fill="url(#boneShadow)"/>
+
+    <path d="M92 154C96.5 168.5 110 178 128 178C146 178 159.5 168.5 164 154C161 161 151 166 128 166C105 166 95 161 92 154Z" fill="#8F7D63" fill-opacity="0.44"/>
+
+    <ellipse cx="96" cy="108" rx="28" ry="24" fill="#1E1B19"/>
+    <ellipse cx="160" cy="108" rx="28" ry="24" fill="#1E1B19"/>
+    <ellipse cx="96" cy="106" rx="22" ry="18" fill="#080808"/>
+    <ellipse cx="160" cy="106" rx="22" ry="18" fill="#080808"/>
+    <ellipse cx="88" cy="97" rx="7" ry="4" fill="#F8F2E7" fill-opacity="0.18"/>
+    <ellipse cx="152" cy="97" rx="7" ry="4" fill="#F8F2E7" fill-opacity="0.18"/>
+
+    <path d="M128 121C118 121 112 132 112 142C112 151 117 157 128 157C139 157 144 151 144 142C144 132 138 121 128 121Z" fill="#0B0B0B"/>
+    <path d="M128 126L118 146H138L128 126Z" fill="#171717"/>
+
+    <path d="M103 182C103 172.1 111.1 164 121 164H135C144.9 164 153 172.1 153 182V199C153 206.7 146.7 213 139 213H117C109.3 213 103 206.7 103 199V182Z" fill="#D5C5AB"/>
+    <path d="M106 181C106 172.8 112.8 166 121 166H135C143.2 166 150 172.8 150 181V198C150 204.6 144.6 210 138 210H118C111.4 210 106 204.6 106 198V181Z" fill="#C6B392"/>
+
+    <rect x="111" y="175" width="6" height="35" rx="2.5" fill="#F0E6D4"/>
+    <rect x="119" y="175" width="6" height="35" rx="2.5" fill="#EDE0CC"/>
+    <rect x="127" y="175" width="6" height="35" rx="2.5" fill="#F4EADB"/>
+    <rect x="135" y="175" width="6" height="35" rx="2.5" fill="#EBDDCA"/>
+    <rect x="143" y="175" width="6" height="35" rx="2.5" fill="#E7D6BE"/>
+
+    <path d="M74 83C79 58 98 42 126 40" stroke="#8A785E" stroke-opacity="0.38" stroke-width="4" stroke-linecap="round"/>
+    <path d="M182 83C177 58 158 42 130 40" stroke="#8A785E" stroke-opacity="0.38" stroke-width="4" stroke-linecap="round"/>
+    <path d="M126 48L119 64" stroke="#887359" stroke-opacity="0.42" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M149 63L143 78" stroke="#7E6B52" stroke-opacity="0.34" stroke-width="3" stroke-linecap="round"/>
+    <path d="M103 67L98 83" stroke="#7A674F" stroke-opacity="0.28" stroke-width="3" stroke-linecap="round"/>
+
+    <path d="M89 142C95 149 108 154 128 154C148 154 161 149 167 142" stroke="#8B7658" stroke-opacity="0.42" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>
